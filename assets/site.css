@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1716);--ink:light-dark(#1a1817,#eef3f2);--mute:light-dark(#5b5753,#a9b6b3);--teal:#0d7680;--teal-d:light-dark(#0a5a62,#0b4f56);--pink:light-dark(#ffe3dc,#2a1c1a);--claret:light-dark(#990f3d,#ff7aa0);--line:light-dark(#e6dfdb,#24302e);--card:light-dark(#fff,#16201f);--field:light-dark(#f7f4f2,#18211f);--acc:light-dark(#0d7680,#5cc3cc)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141311);--ink:light-dark(#1a1a1a,#f3f1ea);--mute:light-dark(#5b5753,#b3ad9f);--y:#FFD100;--char:#1f1e1b;--teal:#FFD100;--teal-d:light-dark(#24231f,#1b1a17);--pink:light-dark(#FFF6CC,#2a2512);--claret:light-dark(#7a5a00,#FFD100);--line:light-dark(#e8e4d8,#2e2c27);--card:light-dark(#fff,#1c1b18);--field:light-dark(#f8f6ef,#22201c);--acc:light-dark(#6b5000,#FFD100)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all}
@@ -111,3 +111,17 @@ pre,.scroll{overflow-x:auto}
 .ph .hi{width:100%;height:auto;max-height:420px;object-fit:contain;background:#fff;border-radius:20px;display:block}
 @media(max-width:800px){.ph .pg{grid-template-columns:minmax(0,1fr)}.ph .hi{max-height:300px}}
 table.spec th{width:34%;color:var(--mute);font-weight:600;vertical-align:top}
+
+/* 지러스트 브랜드 컬러 (노랑 + 검정) */
+.btn.p{background:#1a1a1a;border-color:#1a1a1a;color:#FFD100}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.p{background:#FFD100;border-color:#FFD100;color:#1a1a1a}}
+:root[data-theme=dark] .btn.p{background:#FFD100;border-color:#FFD100;color:#1a1a1a}
+.ph{background:#FFD100;color:#1a1a1a}
+.ph .btn:not(.p){color:#1a1a1a}
+.ph .btn.p{background:#1a1a1a;border-color:#1a1a1a;color:#FFD100}
+.cb{background:var(--char);color:#fff}
+.cb .btn:not(.p),.dark .btn:not(.p){color:#fff}
+.cb .btn.p,.dark .btn.p{background:#FFD100;border-color:#FFD100;color:#1a1a1a}
+.steps li::before,.dark .steps li::before{background:#FFD100;color:#1a1a1a}
+.dark .card em,.dark .card .k{color:#FFD100}
+.ph .btn:focus-visible,.hero .btn:focus-visible{outline-color:#1a1a1a}
