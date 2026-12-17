@@ -125,3 +125,10 @@ table.spec th{width:34%;color:var(--mute);font-weight:600;vertical-align:top}
 .steps li::before,.dark .steps li::before{background:#FFD100;color:#1a1a1a}
 .dark .card em,.dark .card .k{color:#FFD100}
 .ph .btn:focus-visible,.hero .btn:focus-visible{outline-color:#1a1a1a}
+.blogband{padding:40px 0}
+.blogband .w{width:calc(100% - 40px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border:2px solid #1a1a1a;border-radius:22px;padding:28px;background:var(--pink)}
+:root[data-theme=dark] .blogband .w{border-color:#FFD100}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .blogband .w{border-color:#FFD100}}
+.blogband h2{margin:4px 0 8px}
+.blogband .lead{margin:0}
+@media(max-width:1100px){.nav a{padding:10px 8px;font-size:14.5px}}
